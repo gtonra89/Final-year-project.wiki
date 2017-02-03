@@ -1,0 +1,5 @@
+Welcome to the Final-year-project wiki!
+
+My project will be on a stock management system for either farm stock(eg livestock,grain and grass yields) or else a shop system like a charity shop for keeping stock of all items  
+
+i have yet to finalize my programming language for this but the will be at least (html java-script bootstrap) and more than likely a MySQL Database to store the data  
