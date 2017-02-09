@@ -5,3 +5,4 @@ My project will be on a stock management system for either farm stock(eg livesto
 i have yet to finalize my programming language for this but the will be at least (html java-script bootstrap) and more than likely a MySQL Database to store the data  
 
 <a href="https://github.com/gtonra89/Final-year-project/wiki/Features">Features</a>
+<a href="https://github.com/gtonra89/Final-year-project/wiki/Future-Development">Future Development</a>
