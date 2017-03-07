@@ -1,6 +1,6 @@
 System Requirements
 
-For this App to run on your Computer you will need the following dependencies
+For this App to run on your Computer you will need the following dependencies<br>
   
 1. Familiarity with the CMD Prompt on your chosen OS System (eg Windows,Linux,Mac OS)<br>
 
