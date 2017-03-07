@@ -11,7 +11,7 @@ For this App to run on your Computer you will need the following dependencies<br
 4.Internet Access<br><br>
 
 For this App to run on Your Mobile Device Eg(android,ios)<br>
-For Android Navigate to: <a href="https://play.google.com/store/apps/details?id=com.ionic.viewapp&hl=en">Click Here</a>For IOS Navigate to: <a href="https://itunes.apple.com/ie/app/ionic-view/id849930087?mt=8">Click Here</a><br>
+For Android Navigate to: <a href="https://play.google.com/store/apps/details?id=com.ionic.viewapp&hl=en">Click Here</a> For IOS Navigate to: <a href="https://itunes.apple.com/ie/app/ionic-view/id849930087?mt=8">Click Here</a><br>
 
 Once you have Downloaded To Ionic View on your device 
 simply enter this code to view app Simply Enter this Code to view App:<b>73F274EO<b> 
