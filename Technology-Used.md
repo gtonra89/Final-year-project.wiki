@@ -11,7 +11,7 @@ At a high level, Ionic 2 is very similar conceptually to Ionic 1. In Ionic 1 you
 
 Angular 2 was written in TypeScript, a superset of JavaScript that implements many new ES2016+ features.
 By focusing on making the framework easier for computers to process, Angular 2 allows for a much richer development ecosystem. Programmers using sophisticated text editors (or IDEs) will notice dramatic improvements with auto-completion and type suggestions. These improvements help to reduce the cognitive burden of learning Angular 2. Fortunately for traditional ES5 JavaScript programmers this does not mean that development must be done in TypeScript or ES2015: programmers can still write vanilla JavaScript that runs without transpilation.</p>
-
+<br>
 <h2>NodeJS<h2>
 <p>Node.js is an open source, cross-platform runtime environment for developing server-side and networking applications. Node.js applications are written in JavaScript, and can be run within the Node.js runtime on OS X, Microsoft Windows, and Linux.
 
