@@ -1,6 +1,6 @@
 # Welcome to the Final-year-project Design Document!
 
-<h2>My project will be on a E-commerce Store</h2>   
+<h2>My project will be on a Ionic 2 Workout App that implemnets MLab Database,Angular2,Typescript & NodeJS</h2>   
 <ol>
 <li><a href="https://github.com/gtonra89/Final-year-project/wiki/Introduction">Introduction</a><br></li>
 <li><a href="https://github.com/gtonra89/Final-year-project/wiki/System-Requirements">System Requirements</a><br></li>
