@@ -1,5 +1,5 @@
 <h1>Introduction</h1>
-<h2>Garret Tonra - G003419089 - G00341908@gmit.ie</h2>
+<h2>Garret Tonra - G00341908@gmit.ie</h2>
 <h3>Final Year project Software Development GMIT</h3>
  
 <p>
