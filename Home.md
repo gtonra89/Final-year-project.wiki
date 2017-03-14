@@ -1,6 +1,15 @@
 # Welcome to the Final-Year-Project Design Document!
 
-<h2>My project is a Workout App  Implemented using the following Languages and Database</h2><h3><ol><br><li>MLab Database</li><br><li>Angular2</li><br><li>Typescript</li><br><li>NodeJS</li></ol></h3>   
+<h2>My project is a Workout App  Implemented using the following Languages and Database</h2>
+<h3>
+<ol><br>
+<li>MLab Database</li><br>
+<li>Angular2</li><br>
+<li>Typescript</li><br>
+<li>NodeJS</li>
+</ol>
+</h3>   
+
 <ol>
 <li><a href="https://github.com/gtonra89/Final-year-project/wiki/Introduction">Introduction</a><br></li>
 <li><a href="https://github.com/gtonra89/Final-year-project/wiki/System-Requirements">System Requirements</a><br></li>
