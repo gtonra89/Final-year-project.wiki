@@ -1,5 +1,6 @@
 # Welcome to My Final-Year-Project Design Document!<br>
-Garret Tonra G00341908<br>
+Garret Tonra 
+Student ID :G00341908<br>
 Email: G00341908@gmit.ie<br>
 <h2>My project is a Workout App  Implemented using the following Languages and Database</h2>
 <h3>
