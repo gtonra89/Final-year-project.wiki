@@ -10,7 +10,6 @@ Email: G00341908@gmit.ie<br>
 <li><a href="https://github.com/gtonra89/Final-year-project/wiki/Technology-Used">Technology Used</a><br></li>
 <li><a href="https://github.com/gtonra89/Final-year-project/wiki/Conclusion">Conclusion</a><br></li>
 </ol>
-<br><br>
 <h2>My project is a Workout App  Implemented using the following Languages and Database</h2>
 <h4>
 <ol><br>
