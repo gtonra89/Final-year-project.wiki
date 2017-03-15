@@ -7,12 +7,12 @@
 <li><pre>Angular2 - Typescript&#9;</pre></li>
 <li><pre>NodeJS&#9;</pre></li>
 </ol></h4>
-
-<a href="https://github.com/gtonra89/Final-year-project/wiki/Introduction">Introduction</a> ||
-<a href="https://github.com/gtonra89/Final-year-project/wiki/System-Requirements">System Requirements</a> ||
-<a href="https://github.com/gtonra89/Final-year-project/wiki/Features">Features</a> ||
-<a href="https://github.com/gtonra89/Final-year-project/wiki/Future-Development">Future Development</a> ||
-<a href="https://github.com/gtonra89/Final-year-project/wiki/Technology-Used">Technology Used</a> ||
-<a href="https://github.com/gtonra89/Final-year-project/wiki/Conclusion">Conclusion</a> ||
+<pre>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Introduction">Introduction</a>&#9;</pre>
+<a href="https://github.com/gtonra89/Final-year-project/wiki/System-Requirements">System Requirements</a>
+<a href="https://github.com/gtonra89/Final-year-project/wiki/Features">Features</a>
+<a href="https://github.com/gtonra89/Final-year-project/wiki/Future-Development">Future Development</a>
+<a href="https://github.com/gtonra89/Final-year-project/wiki/Technology-Used">Technology Used</a>
+<a href="https://github.com/gtonra89/Final-year-project/wiki/Conclusion">Conclusion</a>
 
 
