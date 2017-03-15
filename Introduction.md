@@ -14,8 +14,8 @@ That will allow a user to Do the following features to a Workout as Follows:<br>
 <pre>5.implement a Spotify plugin so they can listen Spotify music through this App.&#9;</pre><br> 
 </ol>
 <br>I shall be implementing this on Android/IOS/and Web platforms
+</p><br>
 <br>
-</p>
 <ol>
 <pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Home">Home</a>&#9;</pre>
 <pre><a href="https://github.com/gtonra89/Final-year-project/wiki/System-Requirements">System Requirements</a>&#9;</pre>
