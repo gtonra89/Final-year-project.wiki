@@ -6,8 +6,8 @@ Email: G00341908@gmit.ie<br>
 <h3>
 <ol><br>
 <li>MLab Database</li><br>
-<li>Angular2</li><br>
-<li>Typescript</li><br>
+<li>ionic 2 Framework</li><br>
+<li>Angular2 - Typescript</li><br>
 <li>NodeJS</li>
 </ol>
 </h3>   
