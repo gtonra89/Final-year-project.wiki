@@ -4,7 +4,16 @@
 <br>
 <br>
 <p>
-For my Final Year Project I have decided to make a ionic 2 web application for a workout planner.
+I have decided to create a Ionic 2 Web Application that is a User Friendly Workout App. The project was guided by the following excerpt from the project instructions:
+
+You are required to develop a application written in the preferred programming language of your Choice.
+You must devise an idea for a application
+write the software,
+write documentation explaining how the application works,
+and write a short user guide for it.
+
+The Application i Chose was a mobile/web based Workout App that is written using the ionic 2 framework,Angular 2 - Typescript,Nodejs,and served on MLab Database.
+
 I shall be implementing this on Android/IOS/and Web platforms<br><br>
 This App will allow a user to do the following features to a Workout as follows:</p><br>
 <ol>
