@@ -4,8 +4,9 @@
 <br>
 <br>
 <p>
-For my Final Year Project I have decided to make a ionic 2 web application for a workout planner.<br>
-That will allow a user to Do the following features to a Workout as Follows:</p><br>
+For my Final Year Project I have decided to make a ionic 2 web application for a workout planner.
+I shall be implementing this on Android/IOS/and Web platforms<br><br>
+This App will allow a user to do the following features to a Workout as follows:</p><br>
 <ol>
 <pre>1.Add a workout.&#9;</pre><br>
 <pre>2.Delete a workout.&#9;</pre><br>
@@ -13,8 +14,6 @@ That will allow a user to Do the following features to a Workout as Follows:</p>
 <pre>4.View workout details.&#9;</pre><br>
 <pre>5.implement a Spotify plugin so they can listen Spotify music through this App.&#9;</pre><br> 
 </ol>
-
-I shall be implementing this on Android/IOS/and Web platforms<br>
 <br>
 <br>
 <ol>
