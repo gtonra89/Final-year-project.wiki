@@ -1,7 +1,5 @@
 # Welcome to My Final-Year-Project Design Document!<br>
-Garret Tonra<br> 
-Student ID :G00341908<br>
-Email: G00341908@gmit.ie<br>
+Garret Tonra<pre>&#9;</pre>Student ID :G00341908<pre>&#9;</pre>Email: G00341908@gmit.ie<br>
 <ol>
 <li><a href="https://github.com/gtonra89/Final-year-project/wiki/Introduction">Introduction</a><br></li>
 <li><a href="https://github.com/gtonra89/Final-year-project/wiki/System-Requirements">System Requirements</a><br></li>
