@@ -5,7 +5,7 @@
 <li>MLab Database</li>
 <li>ionic 2 Framework</li>
 <li>Angular2 - Typescript</li>
-<li><NodeJS</li>
+<li>NodeJS</li>
 </ol></h4>
 <pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Introduction">Introduction</a>&#9;</pre>
 <pre><a href="https://github.com/gtonra89/Final-year-project/wiki/System-Requirements">System Requirements</a>&#9;</pre>
