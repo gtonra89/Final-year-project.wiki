@@ -1,4 +1,4 @@
-# Features of Workout App :)
+# Features of Workout App
 <br>
 <ol>
 <li><a href="https://github.com/gtonra89/Final-year-project/wiki/Home">Home</a><br></li>
