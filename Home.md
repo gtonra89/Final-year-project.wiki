@@ -3,14 +3,14 @@ Garret Tonra<br>
 Student ID :G00341908<br>
 Email: G00341908@gmit.ie<br>
 <h2>My project is a Workout App  Implemented using the following Languages and Database</h2>
-<h3>
+<h4>
 <ol><br>
 <li>MLab Database</li><br>
 <li>ionic 2 Framework</li><br>
 <li>Angular2 - Typescript</li><br>
 <li>NodeJS</li>
 </ol>
-</h3>   
+</h4>   
 
 <ol>
 <li><a href="https://github.com/gtonra89/Final-year-project/wiki/Introduction">Introduction</a><br></li>
