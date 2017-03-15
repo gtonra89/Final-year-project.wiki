@@ -20,9 +20,8 @@ This App will allow a user to do the following features to a Workout as follows:
 <pre>2.Delete a workout.&#9;</pre><br>
 <pre>3.Add a new Exercise to the List.&#9;</pre><br>
 <pre>4.View workout details.&#9;</pre><br>
-<pre>5.implement a Spotify plugin so they can listen Spotify music through this App.&#9;</pre><br> 
+<pre>5.implement a Spotify plugin so they can listen Spotify music through this App.&#9;</pre> 
 </ol>
-<br>
 <h2>Document Navigation</h2>
 <ol>
 <pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Home">Home</a>&#9;</pre>
