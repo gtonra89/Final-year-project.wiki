@@ -6,7 +6,6 @@
 <li><a href="https://github.com/gtonra89/Final-year-project/wiki/Technology-Used">Technology Used</a><br></li>
 <li><a href="https://github.com/gtonra89/Final-year-project/wiki/Conclusion">Conclusion</a><br></li>
 </ol>
-<br>
 <h3>Features of The Workout App are as follows</h3>
 <ol>
 <li>Add a Workout - users wil be able add a workout to the workouts page list via the add a workout tab </li>
