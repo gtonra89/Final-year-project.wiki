@@ -9,9 +9,9 @@ That will allow a user to Do the following features to a Workout as Follows:<br>
 <ol>
 <pre>1.Add a workout.&#9;</pre><br>
 <pre>2.Delete a workout.&#9;</pre><br>
-<pre>3.Add a new Exercise to the List if it is not in the Pre-loaded list of Exercises Already in the App.&#9;</pre><br>
-<pre>4.View workout details eg(Exercise,sets,reps,weight to lift).&#9;</pre><br>
-<pre>5.I shall hopefully be hoping to implement a Spotify plugin so they can listen to Spotify music through this App.&#9;</pre><br> 
+<pre>3.Add a new Exercise to the List.&#9;</pre><br>
+<pre>4.View workout details.&#9;</pre><br>
+<pre>5.implement a Spotify plugin so they can listen Spotify music through this App.&#9;</pre><br> 
 </ol>
 <br>I shall be implementing this on Android/IOS/and Web platforms
 </p>
