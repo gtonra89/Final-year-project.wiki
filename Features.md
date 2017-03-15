@@ -1,7 +1,13 @@
+<ol>
+<li><a href="https://github.com/gtonra89/Final-year-project/wiki/Home">Home</a><br></li>
+<li><a href="https://github.com/gtonra89/Final-year-project/wiki/Introduction">introduction</a><br></li>
+<li><a href="https://github.com/gtonra89/Final-year-project/wiki/System-Requirements">System Requirements</a><br></li>
+<li><a href="https://github.com/gtonra89/Final-year-project/wiki/Future-Development">Future Development</a><br></li>
+<li><a href="https://github.com/gtonra89/Final-year-project/wiki/Technology-Used">Technology Used</a><br></li>
+<li><a href="https://github.com/gtonra89/Final-year-project/wiki/Conclusion">Conclusion</a><br></li>
+</ol>
+<br>
 # Features of Workout App
-<br>
-
-<br>
 <h3>Some of the features implemented in the workout app are as follows</h3>
 <ol>
 <li>Add a Workout - users wil be able add a workout to the workouts page list via the add a workout tab </li>
