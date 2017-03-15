@@ -11,8 +11,8 @@ Write the software.<br>
 Write documentation explaining how the application works.<br>
 Write a short user guide for it.
 
-The Application i Chose was a Workout App<br>
-The Project is written using : ionic 2 framework, Angular 2 - Typescript, Nodejs & served on MLab Cloud Database.<br>
+The Application I Chose was a Workout App<br>
+The Software is written using the following : ionic 2 framework, Angular 2 - Typescript, Nodejs & served on MLab Cloud Database.<br>
 I shall be implementing this on Android/IOS/and Web platforms<br>
 This App will allow a user to do the following features to a Workout as follows:</p><br>
 <ol>
