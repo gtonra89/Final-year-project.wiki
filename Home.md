@@ -11,10 +11,11 @@
 <h2>My project is a Workout App  Implemented using the following Languages and Database</h2>
 <h4>
 <ol><br>
-<li>MLab Database</li><br>
-<li>ionic 2 Framework</li><br>
-<li>Angular2 - Typescript</li><br>
-<li>NodeJS</li>
+<li><pre>MLab Databasea&#9;</pre</li><br>
+<li><pre>ionic 2 Frameworka&#9;</pre></li><br>
+<li><pre>Angular2 - Typescripta&#9;</pre></li><br>
+<li><pre>NodeJSa&#9;</pre></li>
 </ol>
-</h4> 
+</h4>
+ 
 
