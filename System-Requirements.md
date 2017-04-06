@@ -12,11 +12,10 @@ Once you have Downloaded Ionic View on your device
 Simply Enter this code to view App:<b>73F274EO<b> 
 
 <h2>Document Navigation</h2>
-<ol>
 <pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Home">Home</a>&#9;</pre>
 <pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Information">Introduction</a>&#9;</pre>
 <pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Features">Features</a>&#9;</pre>
 <pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Future-Development">Future Development</a>&#9;</pre>
 <pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Technology-Used">Technology Used</a>&#9;</pre>
 <pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Conclusion">Conclusion</a><br>&#9;</pre>
-</ol>
+
