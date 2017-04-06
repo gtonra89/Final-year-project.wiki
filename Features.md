@@ -10,7 +10,7 @@
 <img width="230"src="https://cloud.githubusercontent.com/assets/12545290/24763005/f9113192-1ae7-11e7-821d-b0f69462d71c.png">
 <img width="230"src="https://cloud.githubusercontent.com/assets/12545290/24762957/e01b23aa-1ae7-11e7-818c-f6e949cc15ef.png">
 
-<b>----------------------------------------------Add a Workout------------------------------------------------</b><br>
+<b>----------------------------------------------Add a Workout--------------------------------------------</b><br>
 
 </section>
 <h2>Document Navigation</h2>
