@@ -6,6 +6,9 @@
 <img width="230" src="https://cloud.githubusercontent.com/assets/12545290/24762980/e7f348dc-1ae7-11e7-9d26-9eee964c4d88.png">
 <br><br><br>
 <b>--------------------------------------------Validation checks--------------------------------------</b><br>
+<img width="230"src="https://cloud.githubusercontent.com/assets/12545290/24762987/eb98c70a-1ae7-11e7-9cc4-6d113a534136.png">
+<img width="230"src="https://cloud.githubusercontent.com/assets/12545290/24763005/f9113192-1ae7-11e7-821d-b0f69462d71c.png">
+<img width="230"src="https://cloud.githubusercontent.com/assets/12545290/24762957/e01b23aa-1ae7-11e7-818c-f6e949cc15ef.png">
 
 
 </section>
