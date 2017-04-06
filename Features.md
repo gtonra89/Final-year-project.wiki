@@ -1,8 +1,8 @@
 # Features of The Workout App are as follows
 <section>
-<img src="https://cloud.githubusercontent.com/assets/12545290/24762991/ef35cf0c-1ae7-11e7-973a-7e25499d153d.png">
-<img src="https://cloud.githubusercontent.com/assets/12545290/24763628/d2514eaa-1ae9-11e7-9b0d-d0f62dc1fccf.png">
-<img src="https://cloud.githubusercontent.com/assets/12545290/24762980/e7f348dc-1ae7-11e7-9d26-9eee964c4d88.png">
+<img width="200" src="https://cloud.githubusercontent.com/assets/12545290/24762991/ef35cf0c-1ae7-11e7-973a-7e25499d153d.png">
+<img width="200" src="https://cloud.githubusercontent.com/assets/12545290/24763628/d2514eaa-1ae9-11e7-9b0d-d0f62dc1fccf.png">
+<img width="200" src="https://cloud.githubusercontent.com/assets/12545290/24762980/e7f348dc-1ae7-11e7-9d26-9eee964c4d88.png">
 </section>
 <h2>Document Navigation</h2>
 <pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Home">Home</a>&#9;</pre>
