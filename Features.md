@@ -5,7 +5,7 @@
 <img width="230" src="https://cloud.githubusercontent.com/assets/12545290/24763628/d2514eaa-1ae9-11e7-9b0d-d0f62dc1fccf.png">
 <img width="230" src="https://cloud.githubusercontent.com/assets/12545290/24762980/e7f348dc-1ae7-11e7-9d26-9eee964c4d88.png">
 <br><br><br>
-<b>--------------------------------------Validation checks--------------------------------------</b><br>
+<b>--------------------------------------------Validation checks--------------------------------------</b><br>
 
 
 </section>
