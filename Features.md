@@ -1,4 +1,12 @@
 # Features of The Workout App are as follows
+<ol>
+There are the following features from this App
+1.Add a workout
+2.Delete a Workout
+3.Add exercise to the Dropdown list of Exercises
+4.view Workout Details
+</ol>
+<h2>The Following ScreenShots are provided below for reference </h2>
 <section>
 <b>--------Workout Page------------------Add a Workout Page-------------------About page--------</b><br><br>
 <img width="230" src="https://cloud.githubusercontent.com/assets/12545290/24762991/ef35cf0c-1ae7-11e7-973a-7e25499d153d.png">
