@@ -9,7 +9,7 @@
 <img width="230"src="https://cloud.githubusercontent.com/assets/12545290/24763005/f9113192-1ae7-11e7-821d-b0f69462d71c.png">
 <img width="230"src="https://cloud.githubusercontent.com/assets/12545290/24762957/e01b23aa-1ae7-11e7-818c-f6e949cc15ef.png">
 
-<b>----------------------------------------------Add a Workout--------------------------------------------</b><br><br>
+<b>----------------------------------------------Add a Workout--------------------------------------------</b><br>
 <img width="230"src="https://cloud.githubusercontent.com/assets/12545290/24762971/e3b64b0c-1ae7-11e7-806e-784f6c6facaf.png">
 <img width="230"src="https://cloud.githubusercontent.com/assets/12545290/24763628/d2514eaa-1ae9-11e7-9b0d-d0f62dc1fccf.png">
 <img width="230"src="https://cloud.githubusercontent.com/assets/12545290/24762993/f2982406-1ae7-11e7-8755-150e2263d3d8.png">
