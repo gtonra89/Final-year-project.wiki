@@ -1,8 +1,11 @@
 # Features of The Workout App are as follows
-<ol>
-<li>Add a Workout - users wil be able add a workout to the workouts page list via the add a workout tab </li>
-<img src="https://cloud.githubusercontent.com/assets/12545290/23915926/6cda6c96-08e2-11e7-8986-06df13cd3d8d.png" height="300" width="400">
 
+<b>Workouts Page</b>
+<img src="https://cloud.githubusercontent.com/assets/12545290/24762991/ef35cf0c-1ae7-11e7-973a-7e25499d153d.png">
+<b>About Page</b>
+<img src="https://cloud.githubusercontent.com/assets/12545290/24762980/e7f348dc-1ae7-11e7-9d26-9eee964c4d88.png">
+<b>Add A Workout Page</b>
+<img src="https://cloud.githubusercontent.com/assets/12545290/24763628/d2514eaa-1ae9-11e7-9b0d-d0f62dc1fccf.png">
 
 <h2>Document Navigation</h2>
 <pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Home">Home</a>&#9;</pre>
