@@ -19,6 +19,11 @@ Node.js is an open source, cross-platform runtime environment for developing ser
 
 Node.js also provides a rich library of various JavaScript modules which simplifies the development of web applications using Node.js to a great extent.</p>
 
+
+<h2>NPM (Node Package Manager)</h2>
+<p>
+Npm comes by default with every Node.js installation. Npm makes it easy for JavaScript developers to share the code that they've created to solve particular problems, and for other developers to reuse that code in their own applications. These bits of code are called packages, or sometimes modules. These are reusable components available through easy installation via an online repository, with version and dependency management. A full list of packaged modules can be found on the npm website, or accessed using the npm CLI (Command Line Interface) tool that automatically gets installed with Node.js.
+</p>
 <h2>MLab Database</h2>
 <p>mLab: Database-as-a-Service for MongoDB
 
