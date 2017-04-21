@@ -2,10 +2,25 @@
 There are the following features Available on this workout App
 <br>1.Add a workout
 <br>2.Delete a Workout
-<br>3.Add exercise to the Dropdown list of Exercises
+<br>3.Add exercise to the Drop-down list of Exercises
 <br>4.view Workout Details
+<br><br><br>
+# Issues Encountered
+<p>In the about section of the my app i was trying to have a html page within a html page eg have my github page load into the about.
+
+html page of my ionic app so i decided to try and implement it via an html iframe tag in the about page i had seen on w3schools an example of how o do this so i tried out the example code on my page which worked brilliant at first with the w3schools page loading into about page on my app.
+
+once I had this working i then tried to put my github account address link into the iframe instead of the w3schools link once I done that it kept giving me a blank iframe a bit puzzled by why i kept getting a blank screen i put a second iframe with the w3schools beside the github iframe to see if there was any difference in the code but still to no joy.
+I googled numerous problems similar to mine with iframe to no use until i inspected the console log where i got an Error message saying X-Frame-Options: DENY
+I then googled X-Frame-Options: DENY and github and got my answer
+
+seeminly Github has there Xframe Options set to deny which basically will not all its github site to be displayed in an xframe panel 
+
+after this issue i then acid stipped a old setup of an about page i used last semester for Data Representation which had a nice style layout and github logo link that when clicked on will direct you to my github page where my wiki is located   
+        
 <br><br><br><br>
-<h2>The Following ScreenShots are provided below for reference </h2>
+ 
+<h2>The Following Screen Shots are provided below for reference </h2>
 <br><br>
 <section>
 <b>--------Workout Page------------------Add a Workout Page-------------------About page--------</b><br><br>
