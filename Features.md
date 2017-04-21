@@ -4,10 +4,8 @@ There are the following features Available on this workout App
 <br>2.Delete a Workout
 <br>3.Add exercise to the Drop-down list of Exercises
 <br>4.view Workout Details
-<br><br><br>
-
-<br><br><br><br>
- 
+<br><br>
+<br><br>
 <h2>The Following Screen Shots are provided below for reference </h2>
 <br><br>
 <section>
