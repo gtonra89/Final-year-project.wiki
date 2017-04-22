@@ -1,5 +1,5 @@
 To run on the your computer:
-1.Navigate to my github link --><a href="https://github.com/gtonra89/Final-year-project</a><br>
+1.Navigate to my github link --><a href="https://github.com/gtonra89/Final-year-project">Final Year Project</a><br>
 2 click on the download on the top right hand side of the Page<br>
 3.Once downloaded unzip the folder<br>
 4.Open your cmd prompt<br>
