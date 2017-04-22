@@ -4,7 +4,7 @@ To run on the your computer:
 3.Once downloaded unzip the folder<br>
 4.Open your cmd prompt<br>
 5.In your command prompt change directory to where you have the Project folder located in ie C:\Users\UserName\Downloads
-6.Once you are in the Directory Type into the cmd prompt: ionic serve<br>
+<br>6.Once you are in the Directory Type into the cmd prompt: ionic serve<br>
 7.The App should start to be compiled and Run<br>
 8.go to your browser and navigate to : http://localhost:8100/ <br>
 9.Workout App shall be Displayed<br>
