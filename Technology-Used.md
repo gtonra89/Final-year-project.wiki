@@ -1,4 +1,4 @@
-The Technology that i have used to create my Workout App is Ionic 2, NodeJS ,Angular 2 TypeScript, Html & Scss styling
+# The Technology that i have used to create my Workout App is Ionic 2, NodeJS ,Angular 2 TypeScript, Html & Scss styling
 
 <h2>Ionic 2 FrameWork</h2>
 <p>
