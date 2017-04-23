@@ -1,5 +1,3 @@
-# The Technology that i have used to create my Workout App is Ionic 2, NodeJS ,Angular 2 TypeScript, Html & Scss styling
-
 <h2>Ionic 2 FrameWork</h2>
 <p>
 well Ionic 2 has been very much upgraded from the original Ionic system its a very useful and powerful framework that interacts and integrates with databases and API's very easily
