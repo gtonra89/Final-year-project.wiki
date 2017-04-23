@@ -32,6 +32,7 @@ The frame-ancestors directive of Content Security Policy (introduced in version 
 <h2> Conclusion of Problem </h2>
 after this issue i then acid stripped a old setup of an about page i used last semester for Data Representation which had a nice style layout and github logo link that when clicked on will direct you to my github page where my wiki is located
 <br>
+<h2>Document Navigation</h2>
 <pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Home">Home</a>&#9;</pre>
 <pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Introduction">Introduction</a>&#9;</pre>
 <pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Architecture">Architecture</a>&#9;</pre>
