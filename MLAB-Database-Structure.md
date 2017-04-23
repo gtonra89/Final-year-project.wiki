@@ -5,5 +5,5 @@ My Database Structure is as follows :
 I Used two Separate Databases 
 
 The first Databases was for keeping the Workouts you have added 
-<img src="https://cloud.githubusercontent.com/assets/12545290/25312923/a2b9925c-281c-11e7-8250-d5f11ad0aabf.png">
+<img width=900 src="https://cloud.githubusercontent.com/assets/12545290/25312923/a2b9925c-281c-11e7-8250-d5f11ad0aabf.png">
 The Second Database was for keeping the List of Exercises for the drop-down list 
