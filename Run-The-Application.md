@@ -13,4 +13,16 @@ For this App to run on Your Mobile Device Eg(Android,IOS)<br><br>
 For Android Navigate to: <a href="https://play.google.com/store/apps/details?id=com.ionic.viewapp&hl=en">Android</a><br>For IOS Navigate to: <a href="https://itunes.apple.com/ie/app/ionic-view/id849930087?mt=8">IOS</a><br>
 
 Once you have Downloaded Ionic View on your device 
-Simply Enter this code to view App:<b>73F274EO<b> 
+Simply Enter this code to view App:<b>73F274EO<b>
+<br> 
+<h2>Document Navigation</h2>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Home">Home</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Introduction">Introduction</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Architecture">Architecture</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Technology-Used">Technology Used</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/System-Requirements">System Requirements</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Features">Features</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Future-Development">Future Development</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/MLAB-Database-Structure">Database-Structure</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Issues">Issues</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Conclusion">Conclusion</a>&#9;</pre>
