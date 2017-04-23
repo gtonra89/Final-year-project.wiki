@@ -30,5 +30,15 @@ Content Security Policy
 The frame-ancestors directive of Content Security Policy (introduced in version 1.1) can allow or disallow embedding of content by potentially hostile pages using iframe, object, etc. This directive obsoletes the X-Frame-Options directive. If a page is served with both headers, the frame-ancestors policy should be preferred by the browser.although some popular browsers disobey this requirement.
 </p>
 <h2> Conclusion of Problem </h2>
-after this issue i then acid stripped a old setup of an about page i used last semester for Data Representation which had a nice style layout and github logo link that when clicked on will direct you to my github page where my wiki is located   
-        
+after this issue i then acid stripped a old setup of an about page i used last semester for Data Representation which had a nice style layout and github logo link that when clicked on will direct you to my github page where my wiki is located
+<br>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Home">Home</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Introduction">Introduction</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Architecture">Architecture</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Technology-Used">Technology Used</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/System-Requirements">System Requirements</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Run-The-Application">Run-The-Application</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Features">Features</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Future-Development">Future Development</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/MLAB-Database-Structure">Database-Structure</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Conclusion">Conclusion</a>&#9;</pre>
