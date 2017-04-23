@@ -8,7 +8,7 @@ The first Databases was for keeping the Workouts you have added
 The Strusture is as follows For the table 
 
 | Object_ID                | Sets  | Reps  | Weight | Exercise|
-| -------------------------|:-----:|:-----:|:------:|-----------------------------:|
+| -------------------------|:-----:|:-----:|:------:|-----------------------------|
 | 58fb8b80c2ef162ad309624d |  4    |  5    |  38.0  | Chest Supported Machine Rows |
 
 
@@ -18,7 +18,7 @@ The Second Database was for keeping the List of Exercises for the drop-down list
 The Structure is as Follows : 
 
 | Object_ID                | Exercise|
-| -------------------------|-----------------------------:|
+| -------------------------|-----------------------------|
 | 58fb8b80c2ef162ad309624d | Chest Supported Machine Rows |
 
 <img src="https://cloud.githubusercontent.com/assets/12545290/25313134/7f4581c4-2820-11e7-81ac-f6cd65c624c3.png">
