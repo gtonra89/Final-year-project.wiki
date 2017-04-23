@@ -4,10 +4,8 @@ MLab is a fully managed cloud database service featuring automated provisioning 
 My Database Structure is as follows : 
 
 I Used two Separate Databases 
-<img width=900 src="https://cloud.githubusercontent.com/assets/12545290/25312923/a2b9925c-281c-11e7-8250-d5f11ad0aabf.png">
-
 The first Databases was for keeping the Workouts you have added 
-The strusture is as follows For the table 
+The Strusture is as follows For the table 
 
 | Object_ID                | Sets  | Reps  | Weight | Exercise                     |
 | -------------------------|:-----:|:-----:|:------:|-----------------------------:|
@@ -15,4 +13,12 @@ The strusture is as follows For the table
 
 
 <img src="https://cloud.githubusercontent.com/assets/12545290/25312962/3fd3bd4c-281d-11e7-9d7f-b978925d0f35.png">
+<br><br><br><br>
 The Second Database was for keeping the List of Exercises for the drop-down list 
+The Structure is as Follows : 
+
+| Object_ID                | Exercise                     |
+| -------------------------|-----------------------------:|
+| 58fb8b80c2ef162ad309624d | Chest Supported Machine Rows |
+
+<img src="https://cloud.githubusercontent.com/assets/12545290/25313134/7f4581c4-2820-11e7-81ac-f6cd65c624c3.png">
