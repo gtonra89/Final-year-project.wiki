@@ -17,3 +17,14 @@ The Model is the data and the rules applying to that data, which represent conce
 <p>
 The Controller manages the user requests (received as HTTP GET or POST requests when the user clicks on GUI elements to perform actions). Its main function is to call and coordinate the necessary resources/objects needed to perform the user action. Usually the controller will call the appropriate model for the task and then selects the proper view.</p>
 
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Home">Home</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Introduction">Introduction</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Technology-Used">Technology Used</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/System-Requirements">System Requirements</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Run-The-Application">Run-The-Application</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Features">Features</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Future-Development">Future Development</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/MLAB-Database-Structure">Database-Structure</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Issues">Issues</a>&#9;</pre>
+<pre><a href="https://github.com/gtonra89/Final-year-project/wiki/Conclusion">Conclusion</a>&#9;</pre>
+
